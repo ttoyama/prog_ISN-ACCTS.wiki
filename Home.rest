@@ -3,6 +3,6 @@ hello
 
 Thi is an repository.
 
-.. math::
-    y = ax^2 + bx
+.. code-block:: python
 
+    print "hello"
